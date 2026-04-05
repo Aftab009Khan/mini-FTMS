@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Farmer Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+let user = JSON.parse(localStorage.getItem("user"));
+if (!user || user.role !== "farmer") location.href="login.html";
+</script>
+
+<div class="dashboard">
+<div class="sidebar">
+  <h3>Farmer</h3>
+  <button onclick="show('create')">Create Transport</button>
+  <button onclick="show('list')">My Requests</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="main">
+
+<div id="create" class="section active">
+  <h2>Create Transport</h2>
+
+  <input id="fname" placeholder="Farmer Name">
+  <input id="phone" placeholder="Phone Number">
+
+  <input id="from" placeholder="Pickup Location">
+  <input id="to" placeholder="Destination">
+
+  <input id="crop" placeholder="Crop (Wheat/Rice/Fruits/Vegetables)">
+  <input id="load" placeholder="Load (kg)">
+  <input id="distance" placeholder="Distance (km)">
+
+  <button onclick="createTransport()">Submit</button>
+</div>
+<div id="list" class="section">
+  <h2>My Requests</h2>
+  <div id="requests"></div>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

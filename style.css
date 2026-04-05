@@ -1,0 +1,72 @@
+body {margin:0;font-family:Arial;background:#f5f5f5;}
+
+.navbar {display:flex;justify-content:space-between;padding:15px;background:#2e7d32;color:white;}
+.navbar button{padding:8px;}
+
+.hero {display:flex;align-items:center;justify-content:space-between;padding:40px;font-size: 21px;}
+.hero img{width:800px;height:500px;border-radius:10px;}
+
+.boxes {display:flex;justify-content:space-around;margin:30px;}
+.box {background:white;padding:30px;width:150px;text-align:center;border-radius:10px;text-decoration:none;color:black;}
+
+footer {background:#2e7d32;color:white;text-align:center;padding:15px;}
+
+.form-container {width:300px;margin:100px auto;background:white;padding:20px;border-radius:10px;}
+input,select{width:100%;padding:10px;margin:5px 0;}
+button{padding:10px;background:#2e7d32;color:white;border:none;width:100%;}
+
+.dashboard{display:flex;}
+.sidebar{width:200px;background:#1b5e20;color:white;height:100vh;padding:20px;}
+.main{flex:1;padding:20px;}
+.section{display:none;}
+.section.active{display:block;}
+
+.card{background:rgb(154, 240, 167);padding:10px;margin:10px 0;border-radius:8px;}
+
+.rates{display:flex;justify-content:space-around;margin:30px;border-radius:8px;background:rgb(154, 240, 167)}
+/* Cards Improved */
+.card {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Price */
+.price {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* Status */
+.status {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.Pending {
+  background: orange;
+  color: white;
+}
+
+.Accepted {
+  background: green;
+  color: white;
+}
+
+/* Accept Button */
+.accept-btn {
+  background: #2e7d32;
+  color: white;
+  padding: 8px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Accepted Card */
+.accepted-card {
+  border-left: 5px solid green;
+}

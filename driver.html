@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Driver Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+let user = JSON.parse(localStorage.getItem("user"));
+if (!user || user.role !== "driver") location.href="login.html";
+</script>
+
+<div class="dashboard">
+<div class="sidebar">
+  <h3>Driver</h3>
+  <button onclick="show('requests')">Transport Requests</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="main">
+
+<div id="requests" class="section active">
+  <h2>Available Requests</h2>
+  <div id="allRequests"></div>
+</div>
+
+</div>
+
+<div id="'accepted" class="section">
+  <h2>Accepted Requests</h2>
+  <div id="Accepted"></div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
